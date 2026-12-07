@@ -1,12 +1,5 @@
-# Aula 02 - Condicionais - Exercício 03: Preços médios de modelo automotivo por 3 anos
-# Aluno: Carlos Alexandre Duarte Pereira
-# Disciplina: Python para Data Science | Prof. Me. Daniel Vieira
-# Fonte: Aula 02 - Python para Data Science.pdf (página 26)
-
-'''
-Enunciado:
-Escreva um programa que leia valores médios de preços de um modelo de carro por 3 anos consecutivos e exiba o valor mais alto e mais baixo entre esses três anos.
-'''
+# Condicionais - Exercício 03: Preços de carros
+# Carlos Alexandre Duarte Pereira
 
 preco1 = float(input("Preço médio do carro no primeiro ano: "))
 preco2 = float(input("Preço médio do carro no segundo ano: "))

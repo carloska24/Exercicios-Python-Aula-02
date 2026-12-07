@@ -1,18 +1,5 @@
-# Aula 02 - Condicionais - Exercício 10: Avaliação de desempenho de vendas com validação de metas
-# Aluno: Carlos Alexandre Duarte Pereira
-# Disciplina: Python para Data Science | Prof. Me. Daniel Vieira
-# Fonte: Aula 02 - Python para Data Science.pdf (página 32)
-
-'''
-Enunciado:
-Uma empresa deseja analisar o desempenho mensal de seus vendedores. Desenvolva um programa que solicite o nome de um vendedor, sua meta mensal e o valor total vendido.
-O programa deverá calcular o percentual de atingimento da meta e classificar o desempenho:
-- Abaixo de 80%: Abaixo da meta
-- 80% até menos de 100%: Próximo da meta
-- 100% até menos de 120%: Meta atingida
-- 120% ou mais: Meta superada
-Valide se a meta é maior que zero e se as vendas não são negativas.
-'''
+# Condicionais - Exercício 10: Meta do vendedor
+# Carlos Alexandre Duarte Pereira
 
 nome = input("Nome do vendedor: ")
 meta = float(input("Meta mensal: "))

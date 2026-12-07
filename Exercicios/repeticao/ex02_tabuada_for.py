@@ -1,12 +1,5 @@
-# Aula 02 - Estrutura de repetição - Exercício 02: Tabuada interativa de 1 a 10 com laço for
-# Aluno: Carlos Alexandre Duarte Pereira
-# Disciplina: Python para Data Science | Prof. Me. Daniel Vieira
-# Fonte: Aula 02 - Python para Data Science.pdf (página 42)
-
-'''
-Enunciado:
-2) Solicitar um número e apresentar sua tabuada de 1 a 10 utilizando for.
-'''
+# Repetição - Exercício 02: Tabuada
+# Carlos Alexandre Duarte Pereira
 
 numero = int(input("Digite um número para a tabuada: "))
 

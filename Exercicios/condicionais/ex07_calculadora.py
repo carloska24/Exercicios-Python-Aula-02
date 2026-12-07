@@ -1,12 +1,5 @@
-# Aula 02 - Condicionais - Exercício 07: Calculadora aritmética com tratamento de divisão por zero
-# Aluno: Carlos Alexandre Duarte Pereira
-# Disciplina: Python para Data Science | Prof. Me. Daniel Vieira
-# Fonte: Aula 02 - Python para Data Science.pdf (página 29)
-
-'''
-Enunciado:
-Desenvolva um programa que solicite dois números e uma operação matemática (+, -, * ou /). Utilize estruturas condicionais para identificar a operação e apresentar o resultado. Caso o usuário escolha uma divisão por zero, exiba uma mensagem de erro.
-'''
+# Condicionais - Exercício 07: Calculadora
+# Carlos Alexandre Duarte Pereira
 
 numero1 = float(input("Primeiro número: "))
 numero2 = float(input("Segundo número: "))

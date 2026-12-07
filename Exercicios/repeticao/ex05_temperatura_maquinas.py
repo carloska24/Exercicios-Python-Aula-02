@@ -1,12 +1,5 @@
-# Aula 02 - Estrutura de repetição - Exercício 05: Inspeção térmica de 10 máquinas: contagem em alerta e média
-# Aluno: Carlos Alexandre Duarte Pereira
-# Disciplina: Python para Data Science | Prof. Me. Daniel Vieira
-# Fonte: Aula 02 - Python para Data Science.pdf (página 42)
-
-'''
-Enunciado:
-5) solicitar a temperatura de 10 máquinas, contar quantas ultrapassaram 80 °C e calcular a temperatura média.
-'''
+# Repetição - Exercício 05: Temperatura de dez máquinas
+# Carlos Alexandre Duarte Pereira
 
 soma = 0
 acima80 = 0

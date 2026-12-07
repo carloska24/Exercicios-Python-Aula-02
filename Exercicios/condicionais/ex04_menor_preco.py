@@ -1,12 +1,5 @@
-# Aula 02 - Condicionais - Exercício 04: Menor preço entre três produtos
-# Aluno: Carlos Alexandre Duarte Pereira
-# Disciplina: Python para Data Science | Prof. Me. Daniel Vieira
-# Fonte: Aula 02 - Python para Data Science.pdf (página 26)
-
-'''
-Enunciado:
-Escreva um programa que pergunte o preço de três produtos e indique qual o produto com menor preço.
-'''
+# Condicionais - Exercício 04: Menor preço
+# Carlos Alexandre Duarte Pereira
 
 preco1 = float(input("Preço do produto 1: "))
 preco2 = float(input("Preço do produto 2: "))

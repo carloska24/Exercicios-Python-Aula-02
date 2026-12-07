@@ -1,16 +1,5 @@
-# Aula 02 - Condicionais - Exercício 05: Cálculo de abastecimento e descontos em combustíveis
-# Aluno: Carlos Alexandre Duarte Pereira
-# Disciplina: Python para Data Science | Prof. Me. Daniel Vieira
-# Fonte: Aula 02 - Python para Data Science.pdf (página 27)
-
-'''
-Enunciado:
-Um estabelecimento está vendendo combustíveis com descontos variados:
-- Etanol (E): R$ 1,70/litro. Se litros >= 15, desconto de 4% por litro. Senão, 3% por litro.
-- Diesel (D): R$ 2,00/litro. Se litros >= 15, desconto de 5% por litro. Senão, 3% por litro.
-- Gasolina (G): R$ 4,50/litro. Se litros >= 20, desconto de 3% por litro. Senão, sem desconto.
-Escreva um programa que leia a quantidade de litros vendidos e o tipo de combustível (E, D, G) e calcule o valor a ser pago pelo cliente.
-'''
+# Condicionais - Exercício 05: Desconto nos combustíveis
+# Carlos Alexandre Duarte Pereira
 
 litros = float(input("Quantidade de litros: "))
 tipo = input("Combustível (E - etanol, D - diesel, G - gasolina): ").strip().upper()

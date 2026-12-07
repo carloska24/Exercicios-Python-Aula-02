@@ -1,12 +1,5 @@
-# Aula 02 - Condicionais - Exercício 01: Maior entre dois números
-# Aluno: Carlos Alexandre Duarte Pereira
-# Disciplina: Python para Data Science | Prof. Me. Daniel Vieira
-# Fonte: Aula 02 - Python para Data Science.pdf (página 26)
-
-'''
-Enunciado:
-Escreva um programa que peça à pessoa usuária para fornecer dois números e exibir o número maior.
-'''
+# Condicionais - Exercício 01: Maior entre dois números
+# Carlos Alexandre Duarte Pereira
 
 numero1 = float(input("Digite o primeiro número: "))
 numero2 = float(input("Digite o segundo número: "))
